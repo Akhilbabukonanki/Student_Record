@@ -1,0 +1,1 @@
+// The form is submitted normally to the Flask route so the data is saved to students.txt.
